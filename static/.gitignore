@@ -1,0 +1,26 @@
+# Python caches and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Node environment and system files
+node_modules/
+node.exe
+npm
+npm.cmd
+npm.ps1
+npx
+npx.cmd
+npx.ps1
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# If you prefer to NOT upload your presentation on GitHub, uncomment the line below:
+# *.pptx
